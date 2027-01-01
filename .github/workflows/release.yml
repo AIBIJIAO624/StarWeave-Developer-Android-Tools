@@ -1,0 +1,39 @@
+name: Release Android APK Tools
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare source archive
+        run: |
+          set -e
+          TAG="${GITHUB_REF_NAME}"
+          mkdir -p dist
+          zip -r "dist/StarWeave-Android-Tools-${TAG}.zip" starweave README.md -x '*.pyc'
+          cp engine-packages/*.zip dist/
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_name }}
+          name: StarWeave Developer & Android Tools ${{ github.ref_name }}
+          body: |
+            [源码直链下载](https://github.com/${{ github.repository }}/releases/download/${{ github.ref_name }}/StarWeave-Android-Tools-${{ github.ref_name }}.zip)
+
+            一个引擎一个独立压缩包：
+            - [Ren'Py/RP RAPT 工具](https://github.com/${{ github.repository }}/releases/download/${{ github.ref_name }}/StarWeave-renpy-APK-Tool-v0.8.0.zip)
+            - [KiriKiri 工具](https://github.com/${{ github.repository }}/releases/download/${{ github.ref_name }}/StarWeave-kirikiri-APK-Tool-v0.8.0.zip)
+            - [ONScripter 工具](https://github.com/${{ github.repository }}/releases/download/${{ github.ref_name }}/StarWeave-onscripter-APK-Tool-v0.8.0.zip)
+            - [TyranoScript 工具](https://github.com/${{ github.repository }}/releases/download/${{ github.ref_name }}/StarWeave-tyrano-APK-Tool-v0.8.0.zip)
+            - 其余引擎工具包见 Release assets
+
+            StarWeave 外部引擎 APK 转换工具，主引擎核心保持自研。
+          files: dist/*.zip
+          fail_on_unmatched_files: true
