@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StarWeave Developer & Android Tools</title>
+<style>
+:root{--bg:#07060f;--card:rgba(24,21,52,.82);--line:rgba(160,150,255,.22);--p:#8d8cff;--t:#ecebff;--d:#a7a3c8}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg);color:var(--t);font-family:-apple-system,"Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif}
+body{background:radial-gradient(ellipse at 15% 0%,rgba(111,92,255,.3),transparent 55%),radial-gradient(ellipse at 90% 25%,rgba(255,120,190,.16),transparent 50%),#07060f;min-height:100vh}
+.wrap{max-width:1000px;margin:0 auto;padding:22px 18px 0}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:12px}.mark{width:46px;height:46px;border-radius:14px;background:#0b0a1a;display:grid;place-items:center;font-size:26px;color:var(--p);box-shadow:0 8px 26px rgba(111,92,255,.4)}
+.brand b{font-size:18px}.brand small{display:block;color:var(--d);font-size:11px;margin-top:2px;font-weight:400}
+.repo-btn{display:inline-flex;align-items:center;gap:7px;padding:10px 16px;border-radius:999px;color:#fff;text-decoration:none;font-size:13px;font-weight:700;background:linear-gradient(135deg,#6f5cff,#a965ff);box-shadow:0 6px 20px rgba(111,92,255,.35);white-space:nowrap}
+.hero{margin-top:26px;padding:26px 22px;border-radius:24px;background:linear-gradient(135deg,rgba(46,40,92,.75),rgba(24,20,52,.8));border:1px solid var(--line)}
+h1{font-size:clamp(24px,5vw,34px);margin:6px 0 8px;background:linear-gradient(90deg,#fff,#bfb7ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:#c4bedf;line-height:1.8;font-size:14px;margin:8px 0 16px}
+.tag{display:inline-block;font-size:11px;padding:4px 10px;border-radius:999px;background:rgba(111,92,255,.2);border:1px solid rgba(160,150,255,.3);color:#cfc9ff;margin-right:6px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:13px;font-size:13px;font-weight:700;text-decoration:none;color:#fff;background:linear-gradient(135deg,#6f5cff,#9a68ff);box-shadow:0 8px 22px rgba(111,92,255,.3)}
+.btn.ghost{background:rgba(35,30,70,.65);border:1px solid var(--line);box-shadow:none;color:#dcd7ff}
+.sec-title{margin:28px 2px 12px;font-size:16px;font-weight:800;color:#dcd7ff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{padding:17px;border-radius:19px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0;font-size:15px;color:#f2efff}.card p{margin:0;color:var(--d);font-size:12.5px;line-height:1.7;flex:1}
+.card .btn{padding:9px 13px;font-size:12px;justify-content:center}
+.note{margin-top:18px;padding:14px 16px;border-radius:16px;background:rgba(111,92,255,.12);border:1px solid var(--line);color:#c9c3ea;font-size:12.5px;line-height:1.8}
+footer{margin-top:34px;padding:20px 18px calc(24px + env(safe-area-inset-bottom));text-align:center;color:#77719b;font-size:12px;border-top:1px solid rgba(160,150,255,.12)}
+footer b{color:#b9b2e6}
+@media(max-width:520px){.repo-btn{padding:8px 12px;font-size:12px}.brand b{font-size:15px}}
+</style></head><body>
+<div class="wrap">
+  <div class="top">
+    <div class="brand"><div class="mark">✦</div><div><b>StarWeave Developer &amp; Android Tools</b><small>一个引擎 · 一个独立压缩包</small></div></div>
+    <a class="repo-btn" href="https://github.com/AIBIJIAO624/StarWeave-Developer-Android-Tools" target="_blank" rel="noopener">进入 GitHub 仓库 ↗</a>
+  </div>
+
+  <section class="hero">
+    <span class="tag">PC 转 APK 工具</span><span class="tag">按引擎拆分</span><span class="tag">v0.8.0 Beta</span>
+    <h1>星织安卓转换工具集</h1>
+    <p class="lead">StarWeave 外部引擎的电脑转安卓 APK 工具集合：<b>一个引擎一个独立压缩包</b>。在 SDK 里选择游戏目录后自动检测引擎，提示确认，再进入进度条页面后台加载对应工具；所有下载按钮都是 Release 直链。</p>
+    <div class="btns">
+      <a class="btn" href="https://github.com/AIBIJIAO624/StarWeave-Developer-Android-Tools/releases/download/v0.8.0-beta/StarWeave-Android-Tools-v0.8.0.zip">⬇ 直接下载工具源码合集</a>
+    </div>
+  </section>
+
+  <div class="sec-title">✦ 按引擎下载（直链）</div>
+  <div class="grid">
+    <div class="card"><h3>Ren'Py / RP</h3><p>官方 RAPT 安卓打包工具；SDK 加载后生成 GitHub Actions 云端构建包，支持直链发布 APK。</p><a class="btn" href="https://github.com/AIBIJIAO624/StarWeave-Developer-Android-Tools/releases/download/v0.8.0-beta/StarWeave-renpy-APK-Tool-v0.8.0.zip">⬇ 下载 RP 工具包</a></div>
+    <div class="card"><h3>KiriKiri / KAG</h3><p>识别 .xp3 资源，提供 Kirikiroid2 开源工具源码与转换入口。</p><a class="btn" href="https://github.com/AIBIJIAO624/StarWeave-Developer-Android-Tools/releases/download/v0.8.0-beta/StarWeave-kirikiri-APK-Tool-v0.8.0.zip">⬇ 下载 KiriKiri 工具包</a></div>
+    <div class="card"><h3>ONScripter / NScripter</h3><p>识别 nscript.dat / arc.nsa 等特征，提供 ONScripter 开源解释器源码。</p><a class="btn" href="https://github.com/AIBIJIAO624/StarWeave-Developer-Android-Tools/releases/download/v0.8.0-beta/StarWeave-onscripter-APK-Tool-v0.8.0.zip">⬇ 下载 ONScripter 工具包</a></div>
+    <div class="card"><h3>TyranoScript / TyranoBuilder</h3><p>识别 data/scenario/*.ks 与 tyrano/，提供 TyranoScript 开源源码。</p><a class="btn" href="https://github.com/AIBIJIAO624/StarWeave-Developer-Android-Tools/releases/download/v0.8.0-beta/StarWeave-tyrano-APK-Tool-v0.8.0.zip">⬇ 下载 Tyrano 工具包</a></div>
+    <div class="card"><h3>RPG Maker</h3><p>识别 .rgssad/.rgss3a、www/data/System.json 等；商业引擎无公开源码，包含识别与占位适配器。</p><a class="btn" href="https://github.com/AIBIJIAO624/StarWeave-Developer-Android-Tools/releases/download/v0.8.0-beta/StarWeave-rpgmaker-APK-Tool-v0.8.0.zip">⬇ 下载 RPG Maker 工具包</a></div>
+    <div class="card"><h3>Unity</h3><p>识别 *_Data/globalgamemanagers、UnityPlayer.dll；包含转换入口和占位工作流。</p><a class="btn" href="https://github.com/AIBIJIAO624/StarWeave-Developer-Android-Tools/releases/download/v0.8.0-beta/StarWeave-unity-APK-Tool-v0.8.0.zip">⬇ 下载 Unity 工具包</a></div>
+    <div class="card"><h3>SiglusEngine</h3><p>识别 SiglusEngine.exe / Scene.pck；包含识别、下载入口与适配器占位。</p><a class="btn" href="https://github.com/AIBIJIAO624/StarWeave-Developer-Android-Tools/releases/download/v0.8.0-beta/StarWeave-siglus-APK-Tool-v0.8.0.zip">⬇ 下载 Siglus 工具包</a></div>
+    <div class="card"><h3>BGI / Ethornell</h3><p>识别 BGI.exe 等特征；包含识别、下载入口与适配器占位。</p><a class="btn" href="https://github.com/AIBIJIAO624/StarWeave-Developer-Android-Tools/releases/download/v0.8.0-beta/StarWeave-bgi-APK-Tool-v0.8.0.zip">⬇ 下载 BGI 工具包</a></div>
+    <div class="card"><h3>RealLive</h3><p>识别 REALLIVE.EXE / Seen.txt；包含识别、下载入口与适配器占位。</p><a class="btn" href="https://github.com/AIBIJIAO624/StarWeave-Developer-Android-Tools/releases/download/v0.8.0-beta/StarWeave-reallive-APK-Tool-v0.8.0.zip">⬇ 下载 RealLive 工具包</a></div>
+    <div class="card"><h3>YU-RIS</h3><p>识别 *.ypf 资源；包含识别、下载入口与适配器占位。</p><a class="btn" href="https://github.com/AIBIJIAO624/StarWeave-Developer-Android-Tools/releases/download/v0.8.0-beta/StarWeave-yuris-APK-Tool-v0.8.0.zip">⬇ 下载 YU-RIS 工具包</a></div>
+  </div>
+
+  <div class="note">说明：StarWeave 主引擎始终是必需的自研核心；这里的工具仅用于把外部引擎游戏适配打包成安卓 APK。<br>RP / KiriKiri / ONScripter / TyranoScript 提供公开工具源码；商业引擎需要合法授权或后续自研兼容层。</div>
+</div>
+<footer>All rights reserved. <b>StarWeave（织星）</b> · Copyright © 2027 HOS / AIBIJIAO624</footer>
+</body></html>
